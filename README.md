@@ -18,7 +18,7 @@ $ whoami
 ```
 mtaijim@dev:~$
 
-  name     →  Mtaijim Shaikh
+  name     →  M.taijim Shaikh
   role     →  Full Stack Developer
   stack    →  Java · Spring Boot · React · JavaScript & TypeScript
   focus    →  Scalable Systems · Clean Architecture
